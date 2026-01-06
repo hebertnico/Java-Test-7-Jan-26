@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: getpost
+
+server:
+  port: 9090

@@ -1,0 +1,25 @@
+Misal:
+input array = arr
+target = x
+not found = nf
+
+===============
+
+nf = true
+
+for (i=0; i < arr.length; i++){
+    for (j=0; j < arr.length; j++){
+        if (i != j AND arr[i] + arr[j] = x){
+            nf = false
+            print ("Indeks ke-i dan ke-j")
+            break
+        }
+    }
+}
+
+if (nf) { print ("N/A") }
+
+================
+
+*break digunakan untuk menghentikan looping, 
+hasil yang paling pertama ditemukanlah yang digunakan
